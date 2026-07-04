@@ -1,0 +1,12 @@
+
+BHK,Size,Floor,Area Type,City,Furnishing Status,Tenant Preferred,Bathroom,Rent
+2,1200,3,Super Area,Delhi,Furnished,Family,2,25000
+3,1500,5,Carpet Area,Mumbai,Semi-Furnished,Family,3,45000
+1,600,1,Built Area,Chennai,Unfurnished,Bachelors,1,12000
+2,1000,2,Carpet Area,Bangalore,Furnished,Bachelors,2,22000
+4,2200,8,Super Area,Hyderabad,Semi-Furnished,Family,4,65000
+3,1800,6,Carpet Area,Pune,Furnished,Bachelors,3,38000
+2,900,4,Built Area,Kolkata,Unfurnished,Family,2,18000
+1,550,1,Super Area,Delhi,Semi-Furnished,Bachelors,1,10000
+3,1600,7,Carpet Area,Mumbai,Furnished,Family,3,50000
+2,1100,3,Built Area,Bangalore,Semi-Furnished,Family,2,24000
